@@ -1,0 +1,1239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#080D1A">
+  <meta name="description" content="Portofolio profesional Umaedi — Lulusan Teknik Komputer dan Jaringan (TKJ) dengan pengalaman administrasi pemerintahan desa dan produksi industri.">
+  <meta name="author" content="Umaedi">
+  <title>UMAEDI — Personal Portfolio | Teknik Komputer &amp; Jaringan</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript>
+    <style>
+      .page-loader { display: none !important; }
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <!-- Skip Link untuk Aksesibilitas Keyboard -->
+  <a href="#main-content" class="skip-link visually-hidden">Lewati ke konten utama</a>
+
+  <!-- Page Loader Singkat -->
+  <div id="page-loader" class="page-loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-mark">
+        <span class="loader-ring"></span>
+        <span class="loader-initial">U</span>
+      </div>
+      <p class="loader-label">UMAEDI<span class="accent-cyan">.</span></p>
+    </div>
+  </div>
+
+  <!-- Indikator Progres Scroll -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Dekorasi Latar Belakang Halus -->
+  <div class="ambient-backdrop" aria-hidden="true">
+    <div class="ambient-grid"></div>
+    <div class="ambient-glow ambient-glow-primary"></div>
+    <div class="ambient-glow ambient-glow-secondary"></div>
+    <canvas id="bg-particles" class="ambient-particles"></canvas>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="Beranda Umaedi">
+        <span class="brand-mark" aria-hidden="true">U</span>
+        <span class="brand-text">UMAEDI<span class="accent-cyan">.</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Utama">
+        <ul class="nav-list" id="desktop-nav-list">
+          <li><a href="#home" class="nav-link" aria-current="true">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#certificates" class="nav-link">Certificates</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Buka menu navigasi"
+        >
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <span class="menu-toggle-label">Menu</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer (Native Modal Dialog) -->
+  <dialog id="mobile-drawer" class="mobile-drawer" closedby="any" aria-labelledby="mobile-drawer-title">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <h2 id="mobile-drawer-title" class="mobile-drawer-title">Navigasi</h2>
+        <button type="button" class="icon-close-btn" id="close-drawer-btn" aria-label="Tutup menu navigasi">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav aria-label="Menu Mobile">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link">About</a></li>
+          <li><a href="#education" class="mobile-nav-link">Education</a></li>
+          <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+          <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+          <li><a href="#certificates" class="mobile-nav-link">Certificates</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <button type="button" class="btn btn-secondary btn-full" id="drawer-cv-btn">Download CV</button>
+        <a href="#contact" class="btn btn-primary btn-full mobile-nav-link">Let's Work Together</a>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="section hero-section" tabindex="-1">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-greeting-row reveal-hero">
+            <span class="eyebrow-tag">HELLO, I'M</span>
+            <span class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Terbuka untuk Kesempatan Kerja</span>
+            </span>
+          </div>
+
+          <h1 class="hero-title reveal-hero">
+            UMAEDI<span class="accent-cyan">.</span>
+          </h1>
+
+          <p class="hero-subtitle reveal-hero">
+            <span class="visually-hidden">Fresh Graduate | Computer &amp; Network Engineering | Aspiring Professional</span>
+            <span class="typing-line" id="typing-role" aria-hidden="true" data-text="Fresh Graduate | Computer &amp; Network Engineering | Aspiring Professional">Fresh Graduate | Computer &amp; Network Engineering | Aspiring Professional</span>
+            <span class="typing-cursor" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-description reveal-hero">
+            Saya merupakan lulusan Teknik Komputer dan Jaringan yang memiliki ketertarikan pada teknologi, administrasi, dan dunia profesional. Saya senang mempelajari hal baru, mengembangkan kemampuan, serta mendapatkan pengalaman untuk terus bertumbuh.
+          </p>
+
+          <div class="hero-actions reveal-hero">
+            <a href="#about" class="btn btn-primary">
+              <span>Explore My Portfolio</span>
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary" id="open-cv-btn">
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download CV</span>
+            </button>
+          </div>
+
+          <ul class="hero-highlights reveal-hero" aria-label="Ringkasan profil singkat">
+            <li class="highlight-item">
+              <span class="highlight-label">Pendidikan</span>
+              <span class="highlight-value">SMK Miftahussa'adah (2026)</span>
+            </li>
+            <li class="highlight-item">
+              <span class="highlight-label">Jurusan</span>
+              <span class="highlight-value">Teknik Komputer &amp; Jaringan</span>
+            </li>
+            <li class="highlight-item">
+              <span class="highlight-label">Domisili</span>
+              <span class="highlight-value">Serang, Banten</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Kolom Kanan: Frame Foto Profil Profesional -->
+        <div class="hero-visual reveal-hero">
+          <div class="profile-stage">
+            <!-- Dekorasi Teknologi Minimalis -->
+            <div class="tech-orbit tech-orbit-outer" aria-hidden="true"></div>
+            <div class="tech-corner tech-corner-tl" aria-hidden="true"></div>
+            <div class="tech-corner tech-corner-br" aria-hidden="true"></div>
+
+            <div class="floating-badge floating-badge-top" aria-hidden="true">
+              <span class="badge-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </span>
+              <span>TKJ Graduate • 2026</span>
+            </div>
+
+            <div class="floating-badge floating-badge-bottom" aria-hidden="true">
+              <span class="badge-dot"></span>
+              <span>IT • Admin • Operations</span>
+            </div>
+
+            <!-- Frame Foto dengan Border Gradient Biru -->
+            <figure class="profile-frame" id="profile-frame">
+              <div class="profile-media-box">
+                <!--
+                  PANDUAN FOTO PROFIL:
+                  Letakkan foto profesional Anda dengan nama file "profile.jpg"
+                  di dalam folder: assets/images/profile.jpg
+                -->
+                <img
+                  id="profile-photo"
+                  src="assets/images/profile.jpg"
+                  alt="Foto profil profesional Umaedi"
+                  width="420"
+                  height="500"
+                  fetchpriority="high"
+                  class="profile-img is-hidden"
+                >
+
+                <!-- Placeholder Elegan Non-AI jika profile.jpg belum diunggah -->
+                <div class="profile-placeholder" id="profile-placeholder">
+                  <div class="placeholder-grid" aria-hidden="true"></div>
+                  <div class="placeholder-monogram" aria-hidden="true">
+                    <svg viewBox="0 0 120 120" width="92" height="92" fill="none">
+                      <circle cx="60" cy="60" r="54" stroke="url(#pf-grad)" stroke-width="1.5" stroke-dasharray="6 4"/>
+                      <circle cx="60" cy="46" r="18" stroke="url(#pf-grad)" stroke-width="2"/>
+                      <path d="M29 94c5-14 17-22 31-22s26 8 31 22" stroke="url(#pf-grad)" stroke-width="2" stroke-linecap="round"/>
+                      <defs>
+                        <linearGradient id="pf-grad" x1="12" y1="12" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+                          <stop stop-color="#3185FF"/>
+                          <stop offset="1" stop-color="#42D9F5"/>
+                        </linearGradient>
+                      </defs>
+                    </svg>
+                  </div>
+                  <p class="placeholder-title">Ruang Foto Profil Profesional</p>
+                  <p class="placeholder-hint">Simpan foto Anda di <code>assets/images/profile.jpg</code></p>
+                  <label class="placeholder-upload-btn" for="profile-preview-input">
+                    <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <polyline points="17 8 12 3 7 8"></polyline>
+                      <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                    <span>Preview Foto Lokal</span>
+                  </label>
+                  <input type="file" id="profile-preview-input" accept="image/*" class="visually-hidden">
+                </div>
+              </div>
+              <figcaption class="visually-hidden">Area foto profil resmi Umaedi</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME ==================== -->
+    <section id="about" class="section" tabindex="-1">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <p class="section-kicker">01 / PROFILE</p>
+          <h2 class="section-title">ABOUT ME</h2>
+          <p class="section-lead">Ringkasan latar belakang pendidikan, karakter kerja, serta kesiapan berkontribusi secara profesional.</p>
+        </header>
+
+        <div class="about-grid">
+          <!-- Kartu Biodata Singkat -->
+          <aside class="glass-card about-profile-card" data-reveal>
+            <div class="card-header-row">
+              <span class="card-tag">Identitas Kandidat</span>
+              <span class="mono-code">ID-2026</span>
+            </div>
+            <dl class="profile-facts">
+              <div class="fact-row">
+                <dt>Nama</dt>
+                <dd>Umaedi</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Pendidikan Terakhir</dt>
+                <dd>SMK Miftahussa'adah</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Jurusan</dt>
+                <dd>Teknik Komputer dan Jaringan (TKJ)</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Tahun Kelulusan</dt>
+                <dd>2026</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Lokasi</dt>
+                <dd>Serang, Banten, Indonesia</dd>
+              </div>
+            </dl>
+          </aside>
+
+          <!-- Deskripsi Utama -->
+          <div class="glass-card about-narrative-card" data-reveal data-reveal-delay="100">
+            <h3 class="about-heading">Profil Profesional</h3>
+            <p class="about-text">
+              Saya adalah lulusan SMK jurusan Teknik Komputer dan Jaringan yang memiliki minat pada bidang teknologi informasi, komputer, dan administrasi. Saya memiliki pengalaman praktik kerja lapangan di instansi pemerintahan desa serta pengalaman kerja di lingkungan industri. Saya merupakan pribadi yang bertanggung jawab, mau belajar, mampu beradaptasi, dan memiliki motivasi untuk mengembangkan kemampuan serta pengalaman profesional.
+            </p>
+
+            <div class="about-pillars">
+              <div class="pillar-box">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="4" width="18" height="12" rx="2"></rect>
+                    <path d="M7 20h10"></path>
+                    <path d="M9 16v4"></path>
+                    <path d="M15 16v4"></path>
+                  </svg>
+                </span>
+                <div>
+                  <h4>Dasar Komputer &amp; Jaringan</h4>
+                  <p>Memahami pengoperasian komputer, komponen dasar, dan jaringan tingkat dasar.</p>
+                </div>
+              </div>
+
+              <div class="pillar-box">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                  </svg>
+                </span>
+                <div>
+                  <h4>Administrasi &amp; Tata Kelola Dokumen</h4>
+                  <p>Terbiasa membantu pengelolaan data penduduk, pembuatan surat, dan pengarsipan.</p>
+                </div>
+              </div>
+
+              <div class="pillar-box">
+                <span class="pillar-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <polyline points="9 12 11 14 15 10"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <h4>Disiplin Prosedur Kerja</h4>
+                  <p>Berpengalaman bekerja mengikuti standar operasional dan aturan lingkungan produksi.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION ==================== -->
+    <section id="education" class="section section-alt" tabindex="-1">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <p class="section-kicker">02 / ACADEMIC</p>
+          <h2 class="section-title">EDUCATION</h2>
+          <p class="section-lead">Riwayat pendidikan formal dan fondasi kejuruan di bidang Teknik Komputer dan Jaringan.</p>
+        </header>
+
+        <div class="timeline" data-timeline>
+          <div class="timeline-track" aria-hidden="true">
+            <span class="timeline-track-fill"></span>
+          </div>
+
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-node" aria-hidden="true">
+              <span class="timeline-node-core"></span>
+            </div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-meta">
+                <span class="period-badge">Juni 2023 – Juni 2026</span>
+                <span class="level-tag">SMA / SMK</span>
+              </div>
+              <h3 class="timeline-title">SMK Miftahussa'adah</h3>
+              <p class="timeline-subtitle">Jurusan: Teknik Komputer dan Jaringan (TKJ)</p>
+              <p class="timeline-desc">
+                Mempelajari dasar komputer, perangkat keras, perangkat lunak, sistem operasi, jaringan komputer, dan troubleshooting dasar.
+              </p>
+              <ul class="chip-list" aria-label="Materi yang dipelajari">
+                <li class="chip">Dasar Komputer</li>
+                <li class="chip">Perangkat Keras &amp; Lunak</li>
+                <li class="chip">Sistem Operasi</li>
+                <li class="chip">Jaringan Komputer</li>
+                <li class="chip">Troubleshooting Dasar</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WORK & INTERNSHIP EXPERIENCE ==================== -->
+    <section id="experience" class="section" tabindex="-1">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <p class="section-kicker">03 / EXPERIENCE</p>
+          <h2 class="section-title">EXPERIENCE</h2>
+          <p class="section-lead">Pengalaman kerja industri dan Praktik Kerja Lapangan (PKL) di instansi pemerintahan desa.</p>
+        </header>
+
+        <div class="experience-layout">
+          <!-- Work Experience -->
+          <div class="experience-column">
+            <div class="subsection-heading" data-reveal>
+              <span class="subsection-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                </svg>
+              </span>
+              <h3>Work Experience</h3>
+            </div>
+
+            <article class="glass-card experience-card" data-reveal>
+              <div class="experience-card-top">
+                <div>
+                  <span class="card-tag">Pengalaman Industri</span>
+                  <h4 class="experience-role">Packing / Production Support</h4>
+                  <p class="experience-org">Pabrik Mayora</p>
+                </div>
+                <!--
+                  CATATAN EDIT TANGGAL KERJA:
+                  Ubah teks di dalam <span class="editable-date"> sesuai tanggal mulai dan selesai kerja Anda yang sebenarnya.
+                -->
+                <span class="period-badge period-editable" title="Tanggal kerja dapat disesuaikan">
+                  [Tanggal Kerja: Dapat Diedit]
+                </span>
+              </div>
+
+              <div class="experience-meta-line">
+                <span><strong>Bidang:</strong> Industri makanan dan produksi</span>
+              </div>
+
+              <p class="experience-desc">
+                Memiliki pengalaman dalam kegiatan pengemasan produk, penyusunan produk ke dalam kemasan atau karton, serta mengikuti prosedur kerja dan aturan yang berlaku di lingkungan produksi.
+              </p>
+
+              <ul class="chip-list" aria-label="Fokus aktivitas kerja">
+                <li class="chip">Pengemasan Produk</li>
+                <li class="chip">Penyusunan Karton</li>
+                <li class="chip">Kepatuhan SOP Produksi</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Internship Experience -->
+          <div class="experience-column">
+            <div class="subsection-heading" data-reveal>
+              <span class="subsection-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 21h18"></path>
+                  <path d="M5 21V7l8-4v18"></path>
+                  <path d="M19 21V11l-6-4"></path>
+                  <path d="M9 9v.01"></path>
+                  <path d="M9 12v.01"></path>
+                  <path d="M9 15v.01"></path>
+                  <path d="M9 18v.01"></path>
+                </svg>
+              </span>
+              <h3>Internship Experience</h3>
+            </div>
+
+            <div class="timeline timeline-compact" data-timeline>
+              <div class="timeline-track" aria-hidden="true">
+                <span class="timeline-track-fill"></span>
+              </div>
+
+              <article class="timeline-item" data-reveal>
+                <div class="timeline-node" aria-hidden="true">
+                  <span class="timeline-node-core"></span>
+                </div>
+                <div class="glass-card timeline-card">
+                  <div class="timeline-meta">
+                    <span class="period-badge">1 September 2025 – 1 November 2025</span>
+                    <span class="level-tag">PKL</span>
+                  </div>
+                  <h4 class="timeline-title">Praktik Kerja Lapangan (PKL) / Administrative Intern</h4>
+                  <p class="timeline-subtitle">Balai Desa Nambo Udik — Kecamatan Cikande, Kabupaten Serang</p>
+                  <p class="task-list-label">Tugas dan pengalaman:</p>
+                  <ul class="task-list">
+                    <li>Membantu pengolahan data penduduk.</li>
+                    <li>Membantu pembuatan surat.</li>
+                    <li>Melakukan pengarsipan dokumen.</li>
+                    <li>Membantu pekerjaan administrasi.</li>
+                    <li>Mendapatkan pengalaman pelayanan administrasi pemerintahan desa.</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section id="skills" class="section section-alt" tabindex="-1">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <p class="section-kicker">04 / COMPETENCIES</p>
+          <h2 class="section-title">SKILLS</h2>
+          <p class="section-lead">Pemetaan kompetensi teknis, administrasi perkantoran, dan karakter kerja secara objektif sesuai tingkat penguasaan saat ini.</p>
+        </header>
+
+        <div class="skills-grid">
+          <!-- Kategori 1: Computer & IT -->
+          <article class="glass-card skill-category-card" data-reveal>
+            <div class="skill-category-head">
+              <span class="skill-cat-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <h3>COMPUTER &amp; IT</h3>
+            </div>
+
+            <ul class="skill-meter-list">
+              <li class="skill-meter-item">
+                <div class="skill-meter-top">
+                  <span class="skill-name">Basic Computer Operation</span>
+                  <span class="skill-level-badge level-basic">Basic</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="Basic Computer Operation: tingkat Basic" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-bar-fill" style="--skill-pct: 50%;"></span>
+                </div>
+              </li>
+
+              <li class="skill-meter-item">
+                <div class="skill-meter-top">
+                  <span class="skill-name">Hardware &amp; Software Fundamentals</span>
+                  <span class="skill-level-badge level-basic">Basic</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="Hardware and Software Fundamentals: tingkat Basic" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-bar-fill" style="--skill-pct: 50%;"></span>
+                </div>
+              </li>
+
+              <li class="skill-meter-item">
+                <div class="skill-meter-top">
+                  <span class="skill-name">Basic Windows Operating System</span>
+                  <span class="skill-level-badge level-basic">Basic</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="Basic Windows Operating System: tingkat Basic" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-bar-fill" style="--skill-pct: 50%;"></span>
+                </div>
+              </li>
+
+              <li class="skill-meter-item">
+                <div class="skill-meter-top">
+                  <span class="skill-name">Basic Computer Networking</span>
+                  <span class="skill-level-badge level-basic">Basic</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="Basic Computer Networking: tingkat Basic" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-bar-fill" style="--skill-pct: 45%;"></span>
+                </div>
+              </li>
+
+              <li class="skill-meter-item">
+                <div class="skill-meter-top">
+                  <span class="skill-name">Basic Troubleshooting</span>
+                  <span class="skill-level-badge level-beginner">Beginner</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="Basic Troubleshooting: tingkat Beginner" aria-valuenow="35" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-bar-fill" style="--skill-pct: 35%;"></span>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Kategori 2: Office & Administration -->
+          <article class="glass-card skill-category-card" data-reveal data-reveal-delay="80">
+            <div class="skill-category-head">
+              <span class="skill-cat-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="8" y1="13" x2="16" y2="13"></line>
+                  <line x1="8" y1="17" x2="13" y2="17"></line>
+                </svg>
+              </span>
+              <h3>OFFICE &amp; ADMINISTRATION</h3>
+            </div>
+
+            <ul class="skill-meter-list">
+              <li class="skill-meter-item">
+                <div class="skill-meter-top">
+                  <span class="skill-name">Microsoft Word</span>
+                  <span class="skill-level-badge level-basic">Basic</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="Microsoft Word: tingkat Basic" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-bar-fill" style="--skill-pct: 50%;"></span>
+                </div>
+              </li>
+
+              <li class="skill-meter-item">
+                <div class="skill-meter-top">
+                  <span class="skill-name">Microsoft Excel</span>
+                  <span class="skill-level-badge level-beginner">Beginner</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="Microsoft Excel: tingkat Beginner" aria-valuenow="35" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-bar-fill" style="--skill-pct: 35%;"></span>
+                </div>
+              </li>
+
+              <li class="skill-meter-item">
+                <div class="skill-meter-top">
+                  <span class="skill-name">File &amp; Folder Management</span>
+                  <span class="skill-level-badge level-basic">Basic</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="File and Folder Management: tingkat Basic" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-bar-fill" style="--skill-pct: 50%;"></span>
+                </div>
+              </li>
+
+              <li class="skill-meter-item">
+                <div class="skill-meter-top">
+                  <span class="skill-name">Basic Email Operation</span>
+                  <span class="skill-level-badge level-basic">Basic</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="Basic Email Operation: tingkat Basic" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-bar-fill" style="--skill-pct: 50%;"></span>
+                </div>
+              </li>
+
+              <li class="skill-meter-item">
+                <div class="skill-meter-top">
+                  <span class="skill-name">Document Administration</span>
+                  <span class="skill-level-badge level-basic">Basic</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="Document Administration: tingkat Basic" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-bar-fill" style="--skill-pct: 55%;"></span>
+                </div>
+              </li>
+
+              <li class="skill-meter-item">
+                <div class="skill-meter-top">
+                  <span class="skill-name">Data Entry</span>
+                  <span class="skill-level-badge level-basic">Basic</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-label="Data Entry: tingkat Basic" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-bar-fill" style="--skill-pct: 50%;"></span>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Kategori 3: Personal Skills -->
+          <article class="glass-card skill-category-card" data-reveal data-reveal-delay="160">
+            <div class="skill-category-head">
+              <span class="skill-cat-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </span>
+              <h3>PERSONAL SKILLS</h3>
+            </div>
+
+            <ul class="personal-skills-list">
+              <li class="personal-skill-item">
+                <span class="personal-skill-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Responsibility</strong>
+                  <p>Menjaga komitmen terhadap tugas, prosedur, dan hasil kerja yang diamanahkan.</p>
+                </div>
+              </li>
+              <li class="personal-skill-item">
+                <span class="personal-skill-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Adaptability</strong>
+                  <p>Cepat menyesuaikan diri dengan lingkungan baru, baik instansi maupun industri.</p>
+                </div>
+              </li>
+              <li class="personal-skill-item">
+                <span class="personal-skill-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Teamwork</strong>
+                  <p>Mampu berkomunikasi dan bekerja sama secara kooperatif dalam tim.</p>
+                </div>
+              </li>
+              <li class="personal-skill-item">
+                <span class="personal-skill-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Willingness to Learn</strong>
+                  <p>Terbuka menerima arahan dan aktif mempelajari keterampilan baru yang dibutuhkan.</p>
+                </div>
+              </li>
+              <li class="personal-skill-item">
+                <span class="personal-skill-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Time Management</strong>
+                  <p>Mengatur prioritas kerja dan ketepatan waktu dalam menyelesaikan tugas.</p>
+                </div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATES & ACHIEVEMENTS ==================== -->
+    <section id="certificates" class="section" tabindex="-1">
+      <div class="container">
+        <header class="section-header section-header-row" data-reveal>
+          <div>
+            <p class="section-kicker">05 / CREDENTIALS</p>
+            <h2 class="section-title">CERTIFICATES &amp; ACHIEVEMENTS</h2>
+            <p class="section-lead">Dokumentasi sertifikat dan pencapaian berformat PDF. Klik <strong>View Certificate</strong> untuk membaca atau mengunduh dokumen.</p>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter sertifikat dan penghargaan">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Semua (4)</button>
+            <button type="button" class="filter-btn" data-filter="certificate" aria-pressed="false">Sertifikat (3)</button>
+            <button type="button" class="filter-btn" data-filter="achievement" aria-pressed="false">Penghargaan (1)</button>
+          </div>
+        </header>
+
+        <div class="cert-grid" id="cert-grid">
+          <!-- Sertifikat 1: PKL -->
+          <article class="glass-card cert-card" data-category="certificate" data-reveal>
+            <div class="cert-thumb cert-pdf-thumb">
+              <div class="cert-pdf-cover">
+                <div class="cert-pdf-icon" aria-hidden="true">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="8" y1="13" x2="16" y2="13"></line>
+                    <line x1="8" y1="17" x2="13" y2="17"></line>
+                  </svg>
+                </div>
+                <span class="cert-pdf-filename">sertifikat-pkl.pdf</span>
+                <span class="cert-pdf-status" data-cert-status="0">Dokumen PDF</span>
+              </div>
+              <span class="cert-format-badge">PDF</span>
+              <span class="cert-type-badge">Sertifikat</span>
+            </div>
+
+            <div class="cert-body">
+              <h3 class="cert-title">Sertifikat Praktek Kerja Lapangan (PKL)</h3>
+              <dl class="cert-meta">
+                <div>
+                  <dt>Penerbit</dt>
+                  <dd>Pemerintah Desa Nambo Udik (Kepala Desa: Juhri)</dd>
+                </div>
+                <div>
+                  <dt>Tanggal Penerbitan</dt>
+                  <dd>1 November 2025 • Periode: 1 Sep – 1 Nov 2025</dd>
+                </div>
+              </dl>
+              <p class="cert-desc">
+                Bukti penyelesaian Program Praktek Kerja Lapangan (PKL) di Balai Desa Nambo Udik, Kec. Cikande, Kab. Serang, sebagai apresiasi atas partisipasi aktif dan peningkatan kompetensi.
+              </p>
+              <button
+                type="button"
+                class="btn btn-outline btn-sm cert-view-btn"
+                data-cert-index="0"
+              >
+                <span>View Certificate</span>
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6"></path>
+                  <path d="M10 14L21 3"></path>
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Sertifikat 2: Khatam Juz 30 -->
+          <article class="glass-card cert-card" data-category="certificate" data-reveal data-reveal-delay="80">
+            <div class="cert-thumb cert-pdf-thumb">
+              <div class="cert-pdf-cover">
+                <div class="cert-pdf-icon" aria-hidden="true">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="8" y1="13" x2="16" y2="13"></line>
+                    <line x1="8" y1="17" x2="13" y2="17"></line>
+                  </svg>
+                </div>
+                <span class="cert-pdf-filename">sertifikat-juz-30.pdf</span>
+                <span class="cert-pdf-status" data-cert-status="1">Dokumen PDF</span>
+              </div>
+              <span class="cert-format-badge">PDF</span>
+              <span class="cert-type-badge">Sertifikat</span>
+            </div>
+
+            <div class="cert-body">
+              <h3 class="cert-title">Sertifikat Khatam Juz 30</h3>
+              <dl class="cert-meta">
+                <div>
+                  <dt>Penerbit</dt>
+                  <dd>Yayasan Nur El-Khoir Al-Malisi (MTs Nurel Khoir, Bandung)</dd>
+                </div>
+                <div>
+                  <dt>Tanggal Penerbitan</dt>
+                  <dd>25 Maret 2023 • Angkatan 19 (TP. 2022/2023)</dd>
+                </div>
+              </dl>
+              <p class="cert-desc">
+                Sertifikat penghargaan atas keberhasilan dalam Program Tahfidz Juz 30 dengan predikat &ldquo;Khatam Juz 30&rdquo; yang mencerminkan ketekunan, kedisiplinan, dan konsistensi.
+              </p>
+              <button
+                type="button"
+                class="btn btn-outline btn-sm cert-view-btn"
+                data-cert-index="1"
+              >
+                <span>View Certificate</span>
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6"></path>
+                  <path d="M10 14L21 3"></path>
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Penghargaan 3: Peringkat 1 di Kelas 12 -->
+          <article class="glass-card cert-card" data-category="achievement" data-reveal data-reveal-delay="160">
+            <div class="cert-thumb cert-pdf-thumb">
+              <div class="cert-pdf-cover">
+                <div class="cert-pdf-icon" aria-hidden="true">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                    <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                    <path d="M4 22h16"></path>
+                    <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                    <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                    <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                  </svg>
+                </div>
+                <span class="cert-pdf-filename">penghargaan-peringkat-1.pdf</span>
+                <span class="cert-pdf-status" data-cert-status="2">Dokumen PDF</span>
+              </div>
+              <span class="cert-format-badge">PDF</span>
+              <span class="cert-type-badge badge-achievement">Penghargaan</span>
+            </div>
+
+            <div class="cert-body">
+              <h3 class="cert-title">Piagam Penghargaan — Peringkat 1 di Kelas 12</h3>
+              <dl class="cert-meta">
+                <div>
+                  <dt>Penerbit</dt>
+                  <dd>SMK Miftahussa'adah (Cikande)</dd>
+                </div>
+                <div>
+                  <dt>Tanggal Penerbitan</dt>
+                  <dd>19 Desember 2025 • Semester Ganjil TA 2025–2026</dd>
+                </div>
+              </dl>
+              <p class="cert-desc">
+                Piagam penghargaan atas prestasi meraih Peringkat 1 di Kelas 12 pada Semester Ganjil Tahun Ajaran 2025–2026 di SMK Miftahussa'adah.
+              </p>
+              <button
+                type="button"
+                class="btn btn-outline btn-sm cert-view-btn"
+                data-cert-index="2"
+              >
+                <span>View Certificate</span>
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6"></path>
+                  <path d="M10 14L21 3"></path>
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Sertifikat 4: Rich's Better Our Communities -->
+          <article class="glass-card cert-card" data-category="certificate" data-reveal data-reveal-delay="220">
+            <div class="cert-thumb cert-pdf-thumb">
+              <div class="cert-pdf-cover">
+                <div class="cert-pdf-icon" aria-hidden="true">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="8" y1="13" x2="16" y2="13"></line>
+                    <line x1="8" y1="17" x2="13" y2="17"></line>
+                  </svg>
+                </div>
+                <span class="cert-pdf-filename">sertifikat-richs.pdf</span>
+                <span class="cert-pdf-status" data-cert-status="3">Dokumen PDF</span>
+              </div>
+              <span class="cert-format-badge">PDF</span>
+              <span class="cert-type-badge">Sertifikat</span>
+            </div>
+
+            <div class="cert-body">
+              <h3 class="cert-title">Certificate of Participation — Rich's</h3>
+              <dl class="cert-meta">
+                <div>
+                  <dt>Penerbit</dt>
+                  <dd>Rich's (Plant Manager: Zakaria Helmi)</dd>
+                </div>
+                <div>
+                  <dt>Tanggal Penerbitan</dt>
+                  <dd>[Tanggal / Tahun Penerbitan] • Program: Rich's Better Our Communities</dd>
+                </div>
+              </dl>
+              <p class="cert-desc">
+                Partisipasi dalam program <em>&ldquo;Shape Your Skill – Build Your Tomorrow&rdquo;</em> mencakup topik Safe, Clean &amp; Halal in Food Manufacturing, Technology, Career Confidence, TCCS Production Overview, dan HSE.
+              </p>
+              <button
+                type="button"
+                class="btn btn-outline btn-sm cert-view-btn"
+                data-cert-index="3"
+              >
+                <span>View Certificate</span>
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 3h6v6"></path>
+                  <path d="M10 14L21 3"></path>
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PERSONALITY & CAREER OBJECTIVE ==================== -->
+    <section id="objective" class="section section-alt" tabindex="-1">
+      <div class="container">
+        <div class="glass-card objective-banner" data-reveal>
+          <div class="objective-decor" aria-hidden="true"></div>
+          <p class="section-kicker">VISION &amp; COMMITMENT</p>
+          <h2 class="section-title objective-title">MY CAREER OBJECTIVE</h2>
+          <blockquote class="objective-quote">
+            <p>
+              "Saya memiliki semangat untuk terus berkembang dan memperoleh pengalaman profesional. Saya terbuka terhadap kesempatan kerja di bidang administrasi, operasional, maupun teknologi informasi sesuai dengan kompetensi dan kebutuhan perusahaan. Saya percaya bahwa kemauan belajar, tanggung jawab, dan konsistensi merupakan bagian penting dalam membangun karier."
+            </p>
+          </blockquote>
+          <ul class="chip-list objective-chips" aria-label="Bidang karier yang diminati">
+            <li class="chip">Administrasi</li>
+            <li class="chip">Operasional</li>
+            <li class="chip">Teknologi Informasi (IT Dasar)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section" tabindex="-1">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <p class="section-kicker">06 / CONNECT</p>
+          <h2 class="section-title">CONTACT</h2>
+          <p class="section-lead">Terbuka untuk diskusi peluang kerja, magang lanjutan, maupun wawancara bersama tim HRD perusahaan.</p>
+        </header>
+
+        <div class="contact-layout">
+          <div class="glass-card contact-cta-panel" data-reveal>
+            <h3>Siap Berkontribusi &amp; Bertumbuh Bersama Tim Anda</h3>
+            <p>
+              Silakan hubungi saya melalui saluran kontak di samping atau gunakan tombol di bawah untuk menyiapkan pesan rekrutmen dengan cepat.
+            </p>
+            <div class="contact-cta-actions">
+              <button type="button" class="btn btn-primary" id="lets-work-btn">
+                <span>Let's Work Together</span>
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+            </div>
+            <p class="contact-note">
+              Catatan pemilik situs: Lengkapi placeholder <code>[@username_instagram]</code> di <code>index.html</code> jika diperlukan.
+            </p>
+          </div>
+
+          <div class="contact-cards-grid">
+            <!-- Email -->
+            <article class="glass-card contact-item-card" data-reveal>
+              <div class="contact-icon-wrap" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="contact-item-body">
+                <span class="contact-label">Email</span>
+                <p class="contact-value">
+                  <a class="contact-link" href="mailto:umaediskyz6@gmail.com">umaediskyz6@gmail.com</a>
+                </p>
+              </div>
+              <button type="button" class="copy-btn" data-copy="umaediskyz6@gmail.com" aria-label="Salin alamat email">
+                Salin
+              </button>
+            </article>
+
+            <!-- WhatsApp -->
+            <article class="glass-card contact-item-card" data-reveal data-reveal-delay="60">
+              <div class="contact-icon-wrap" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+              </div>
+              <div class="contact-item-body">
+                <span class="contact-label">WhatsApp</span>
+                <p class="contact-value">
+                  <a class="contact-link" href="https://wa.me/6283818115136" target="_blank" rel="noopener noreferrer">083818115136</a>
+                </p>
+              </div>
+              <button type="button" class="copy-btn" data-copy="083818115136" aria-label="Salin nomor WhatsApp">
+                Salin
+              </button>
+            </article>
+
+            <!-- Instagram Profesional (Placeholder) -->
+            <article class="glass-card contact-item-card" data-reveal data-reveal-delay="120">
+              <div class="contact-icon-wrap" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </div>
+              <div class="contact-item-body">
+                <span class="contact-label">Instagram Profesional</span>
+                <p class="contact-value">[@username_instagram]</p>
+              </div>
+              <button type="button" class="copy-btn" data-copy="[@username_instagram]" aria-label="Salin username Instagram">
+                Salin
+              </button>
+            </article>
+
+            <!-- Lokasi Umum -->
+            <article class="glass-card contact-item-card" data-reveal data-reveal-delay="180">
+              <div class="contact-icon-wrap" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-item-body">
+                <span class="contact-label">Lokasi</span>
+                <p class="contact-value">Serang, Banten, Indonesia</p>
+              </div>
+              <span class="location-tag">Banten</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text">UMAEDI<span class="accent-cyan">.</span></span>
+        <p>Fresh Graduate • Teknik Komputer &amp; Jaringan • Serang, Banten, Indonesia</p>
+      </div>
+      <p class="footer-copy">&copy; 2026 Umaedi. Personal Portfolio Website.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Kembali ke atas halaman" hidden>
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- ==================== MODAL LIGHTBOX SERTIFIKAT ==================== -->
+  <dialog id="certificate-modal" class="app-dialog cert-dialog" closedby="any" aria-labelledby="cert-modal-title">
+    <div class="dialog-shell">
+      <header class="dialog-header">
+        <div>
+          <span class="card-tag" id="cert-modal-category">Sertifikat</span>
+          <h1 id="cert-modal-title" class="dialog-title">Detail Sertifikat</h1>
+        </div>
+        <button type="button" class="icon-close-btn" id="cert-modal-close" aria-label="Tutup pratinjau sertifikat">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </header>
+
+      <div class="cert-modal-body">
+        <div class="cert-pdf-toolbar">
+          <span class="cert-toolbar-path" id="cert-modal-path"></span>
+          <div class="cert-toolbar-actions">
+            <label class="btn btn-outline btn-sm" for="cert-preview-input">
+              <span>Preview PDF Lokal</span>
+            </label>
+            <input type="file" id="cert-preview-input" accept="application/pdf,.pdf" class="visually-hidden">
+            <a id="cert-open-tab-link" class="btn btn-outline btn-sm" href="#" target="_blank" rel="noopener noreferrer">
+              Buka Tab Baru
+            </a>
+            <a id="cert-download-link" class="btn btn-primary btn-sm" href="#" download>
+              Unduh PDF
+            </a>
+          </div>
+        </div>
+
+        <div class="cert-modal-stage">
+          <iframe
+            id="cert-modal-pdf"
+            title="Pratinjau dokumen sertifikat PDF"
+            class="cert-modal-pdf is-hidden"
+          ></iframe>
+          <div id="cert-modal-fallback" class="cert-modal-fallback">
+            <svg aria-hidden="true" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="8" y1="13" x2="16" y2="13"></line>
+              <line x1="8" y1="17" x2="13" y2="17"></line>
+            </svg>
+            <p class="cert-fallback-title">File PDF sertifikat belum tersedia</p>
+            <p class="cert-fallback-hint">Simpan file PDF Anda di lokasi yang tertera di atas atau gunakan tombol <strong>Preview PDF Lokal</strong> untuk menampilkannya sekarang.</p>
+          </div>
+        </div>
+
+        <div class="cert-modal-details">
+          <dl class="cert-meta">
+            <div>
+              <dt>Organisasi Penerbit</dt>
+              <dd id="cert-modal-issuer"></dd>
+            </div>
+            <div>
+              <dt>Tahun / Tanggal Penerbitan</dt>
+              <dd id="cert-modal-date"></dd>
+            </div>
+          </dl>
+          <p id="cert-modal-desc" class="cert-modal-desc"></p>
+        </div>
+      </div>
+
+      <footer class="dialog-footer">
+        <div class="dialog-nav-group">
+          <button type="button" class="btn btn-outline btn-sm" id="cert-prev-btn">Sebelumnya</button>
+          <button type="button" class="btn btn-outline btn-sm" id="cert-next-btn">Berikutnya</button>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm" id="cert-close-footer">Tutup</button>
+      </footer>
+    </div>
+  </dialog>
+
+  <!-- ==================== MODAL CV SUMMARY / DOWNLOAD ==================== -->
+  <dialog id="cv-modal" class="app-dialog cv-dialog" closedby="any" aria-labelledby="cv-modal-title">
+    <div class="dialog-shell">
+      <header class="dialog-header">
+        <div>
+          <span class="card-tag">Curriculum Vitae</span>
+          <h1 id="cv-modal-title" class="dialog-title">Ringkasan CV — Umaedi</h1>
+        </div>
+        <button type="button" class="icon-close-btn" id="cv-modal-close" aria-label="Tutup pratinjau CV">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </header>
+
+      <div class="cv-preview-sheet" id="cv-preview-sheet">
+        <div class="cv-sheet-head">
+          <h2>UMAEDI</h2>
+          <p>Fresh Graduate | Teknik Komputer &amp; Jaringan | Serang, Banten, Indonesia</p>
+          <p class="cv-sheet-contact">Email: umaediskyz6@gmail.com &bull; WhatsApp: 083818115136</p>
+        </div>
+        <div class="cv-sheet-grid">
+          <div>
+            <h3>Pendidikan</h3>
+            <p><strong>SMK Miftahussa'adah</strong> (Juni 2023 – Juni 2026)</p>
+            <p>Teknik Komputer dan Jaringan (TKJ)</p>
+          </div>
+          <div>
+            <h3>Pengalaman Kerja &amp; Magang</h3>
+            <p><strong>Packing / Production Support</strong> — Pabrik Mayora</p>
+            <p><strong>PKL / Administrative Intern</strong> — Balai Desa Nambo Udik (1 Sep – 1 Nov 2025)</p>
+          </div>
+          <div>
+            <h3>Kompetensi Utama</h3>
+            <p>Basic Computer Operation, Hardware &amp; Software Fundamentals, Basic Windows OS, Basic Networking, Microsoft Word (Basic), Microsoft Excel (Beginner), Document Administration, Data Entry.</p>
+          </div>
+          <div>
+            <h3>Sertifikat &amp; Penghargaan</h3>
+            <p>Sertifikat PKL Pemerintah Desa Nambo Udik (1 Nov 2025), Sertifikat Khatam Juz 30 MTs Nurel Khoir (25 Mar 2023), Piagam Penghargaan Peringkat 1 Kelas 12 SMK Miftahussa'adah (19 Des 2025), Certificate of Participation Rich's Better Our Communities.</p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="dialog-footer">
+        <p class="cv-note">Gunakan tombol Cetak / Simpan PDF atau tambahkan file <code>assets/Umaedi-CV.pdf</code>.</p>
+        <div class="dialog-nav-group">
+          <button type="button" class="btn btn-primary btn-sm" id="print-cv-btn">Cetak / Simpan PDF</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="cv-close-footer">Tutup</button>
+        </div>
+      </footer>
+    </div>
+  </dialog>
+
+  <!-- ==================== MODAL LET'S WORK TOGETHER ==================== -->
+  <dialog id="contact-modal" class="app-dialog contact-dialog" closedby="any" aria-labelledby="contact-modal-title">
+    <div class="dialog-shell">
+      <header class="dialog-header">
+        <div>
+          <span class="card-tag">Peluang Kerja</span>
+          <h1 id="contact-modal-title" class="dialog-title">Let's Work Together</h1>
+        </div>
+        <button type="button" class="icon-close-btn" id="contact-modal-close" aria-label="Tutup dialog kontak">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </header>
+
+      <form id="hrd-message-form" class="contact-form">
+        <div class="form-field">
+          <label for="recruiter-company">Nama Perusahaan / Instansi</label>
+          <input type="text" id="recruiter-company" name="company" placeholder="Contoh: PT Maju Bersama" required>
+        </div>
+        <div class="form-field">
+          <label for="recruiter-role">Posisi yang Ditawarkan</label>
+          <input type="text" id="recruiter-role" name="role" placeholder="Contoh: Staff Administrasi / Operator / IT Support" required>
+        </div>
+        <div class="form-field">
+          <label for="recruiter-note">Pesan Singkat</label>
+          <textarea id="recruiter-note" name="note" rows="3" placeholder="Tuliskan jadwal wawancara atau informasi singkat lowongan..."></textarea>
+        </div>
+        <div class="dialog-footer">
+          <button type="submit" class="btn btn-primary btn-sm">Salin Draf Pesan HRD</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="contact-close-footer">Batal</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Live Region untuk Notifikasi Toast -->
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
